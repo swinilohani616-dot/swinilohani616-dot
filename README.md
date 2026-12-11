@@ -93,11 +93,9 @@ I like building **useful software**, digging into **AI/ML**, and contributing to
   <a href="https://github.com/swinilohani616-dot">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
-  <!-- Add your LinkedIn URL below and uncomment:
-  <a href="https://www.linkedin.com/in/YOUR-HANDLE/">
+  <a href="https://www.linkedin.com/in/swini-lohani-a22a953a9/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  -->
 </p>
 
 <!-- Animated wave footer -->
