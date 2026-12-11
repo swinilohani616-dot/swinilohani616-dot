@@ -1,6 +1,6 @@
 <!-- Animated wave header -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7F00FF,50:E100FF,100:00C9FF&height=200&section=header&text=Hi,%20I'm%20Swini!&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%2FML%20Developer%20%7C%20Open%20Source%20Contributor&descAlignY=58&descSize=18" alt="Header" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7F00FF,50:E100FF,100:00C9FF&height=200&section=header&text=Swini%20Lohani&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%2FML%20Developer%20%7C%20Open%20Source%20Contributor&descAlignY=58&descSize=18" alt="Header" />
 </p>
 
 <!-- Typing animation -->
@@ -77,7 +77,7 @@ I like building **useful software**, digging into **AI/ML**, and contributing to
   <a href="https://github.com/NOAA-FIMS/FIMS">
     <img src="https://img.shields.io/badge/NOAA--FIMS-0085CA?style=for-the-badge&logo=github&logoColor=white" alt="NOAA-FIMS" />
   </a>
-  <img src="https://img.shields.io/badge/More%20coming%20soon-🚀-E100FF?style=for-the-badge" alt="More coming soon" />
+  <img src="https://img.shields.io/badge/And%20many%20more-🚀-E100FF?style=for-the-badge" alt="And many more" />
 </p>
 
 ---
@@ -85,16 +85,7 @@ I like building **useful software**, digging into **AI/ML**, and contributing to
 ## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Bar%20Chart.png" width="32" /> GitHub Stats
 
 <p align="center">
-  <img src="./profile-summary-card-output/tokyonight/0-profile-details.svg" alt="Profile details" />
-</p>
-
-<p align="center">
-  <img height="180" src="./profile-summary-card-output/tokyonight/3-stats.svg" alt="Stats" />
-  <img height="180" src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" alt="Most commit language" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=swinilohani616-dot&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+  <img src="./assets/github-stats.svg" alt="GitHub stats: pull requests, merged PRs, issues, repos contributed to, public repos and stars" />
 </p>
 
 ---
