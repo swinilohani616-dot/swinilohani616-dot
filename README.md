@@ -44,6 +44,30 @@ I like building **useful software**, digging into **AI/ML**, and contributing to
 
 ---
 
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Pushpin.png" width="32" /> Pinned Projects
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <h3><a href="https://github.com/swinilohani616-dot/Theatre-Buddy"><b>🎭 Theatre-Buddy</b></a></h3>
+      <p>Interactive cinema seat booking: group-seat suggestions, safe seat holds that can't double-book, and a 3D view from your seat before you book.</p>
+      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" /> <img src="https://img.shields.io/github/stars/swinilohani616-dot/Theatre-Buddy?style=flat-square&color=E100FF" alt="Stars" /> <img src="https://img.shields.io/github/last-commit/swinilohani616-dot/Theatre-Buddy?style=flat-square&color=00C9FF" alt="Last commit" /><br/><a href="https://theatre-buddy.vercel.app">🌐 Live demo</a>
+    </td>
+    <td width="33%" valign="top">
+      <h3><a href="https://github.com/swinilohani616-dot/seva-ready"><b>🏛️ seva-ready</b></a></h3>
+      <p>A personal guide to Indian government services: which ones apply, what documents you need, and the next step to take. Rules are written as code, and AI only helps with intake.</p>
+      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" /> <img src="https://img.shields.io/github/stars/swinilohani616-dot/seva-ready?style=flat-square&color=E100FF" alt="Stars" /> <img src="https://img.shields.io/github/last-commit/swinilohani616-dot/seva-ready?style=flat-square&color=00C9FF" alt="Last commit" />
+    </td>
+    <td width="33%" valign="top">
+      <h3><a href="https://github.com/swinilohani616-dot/Salt-Saver"><b>💊 Salt-Saver</b></a></h3>
+      <p>Finds generic substitutes for prescribed medicines and calculates how much you save on a prescription.</p>
+      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript" /> <img src="https://img.shields.io/github/stars/swinilohani616-dot/Salt-Saver?style=flat-square&color=E100FF" alt="Stars" /> <img src="https://img.shields.io/github/last-commit/swinilohani616-dot/Salt-Saver?style=flat-square&color=00C9FF" alt="Last commit" />
+    </td>
+  </tr>
+</table>
+
+---
+
 ## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Globe%20Showing%20Asia-Australia.png" width="32" /> Open Source Contributions
 
 <p align="center">
